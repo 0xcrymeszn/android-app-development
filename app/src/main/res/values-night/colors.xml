@@ -1,0 +1,7 @@
+<resources>
+    <color name="screen_background">#141B25</color>
+    <color name="task_surface">#222D3B</color>
+    <color name="accent">#A8C8F5</color>
+    <color name="heading_color">#A8C8F5</color>
+    <color name="secondary_text">#B5C3D5</color>
+</resources>

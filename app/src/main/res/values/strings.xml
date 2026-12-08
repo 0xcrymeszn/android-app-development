@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Daily Task Tracker</string>
+    <string name="task_progress">%1$d of %2$d tasks completed</string>
+    <string name="add_task">+ Add Task</string>
+    <string name="add_task_heading">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="task_details">Task Details</string>
+    <string name="task_title">Task title (required)</string>
+    <string name="title_hint">Enter task title</string>
+    <string name="description_optional">Description (optional)</string>
+    <string name="description_hint">Enter details</string>
+    <string name="description">Description</string>
+    <string name="due_date">Due date</string>
+    <string name="choose_date">Select date: %1$s</string>
+    <string name="due_label">Due: %1$s</string>
+    <string name="toggle_task">Completion status for %1$s</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="back">Back</string>
+    <string name="completed">Completed</string>
+    <string name="no_description">No description</string>
+    <string name="empty_tasks">No tasks yet. Tap Add Task to get started.</string>
+    <string name="title_required">Please enter a task title.</string>
+    <string name="task_saved">Task saved.</string>
+    <string name="save_failed">Could not complete the change.</string>
+    <string name="task_missing">Task not found.</string>
+    <string name="delete_task">Delete task?</string>
+    <string name="delete_message">This will permanently remove this task.</string>
+    <string name="task_deleted">Task deleted.</string>
+</resources>
