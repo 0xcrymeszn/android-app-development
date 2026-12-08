@@ -2,38 +2,16 @@
 
 This is a small Android class project for managing daily tasks. It uses Java, XML layouts, Android Activities and SQLiteOpenHelper. No Kotlin, Compose, Room, account or cloud service is needed. The app has no internet permission and works with local data.
 
-## Project Activity 3 – Development Update
-
-**Current project version: 0.3 (Java prototype)**
-
-Since my previous submission, I changed the planned implementation from Kotlin and Jetpack Compose to Java and XML layouts. I also replaced Room with SQLiteOpenHelper so I can practice the basic SQLite operations covered in class. The purpose of the app, the three-screen wireframe, and the original task database design have stayed the same.
-
-The Java source code now includes the home screen, a form for adding and editing tasks, and a task details screen. The database code supports adding, reading, updating, and deleting tasks. The home screen also groups tasks by their due dates and completion status. I kept the app offline to avoid adding unnecessary complexity for this project.
-
-The next step is to build the project in Android Studio and test the features on an emulator. The full Android build and emulator tests are still pending verification.
-
-## Version Changelog
-
-These version numbers identify project milestones rather than Android release builds.
-
-| Version | Stage | Changes |
-| --- | --- | --- |
-| 0.1 | Previous – planning | Selected the Daily Task Tracker idea, defined its purpose and features, and updated the project outline. |
-| 0.2 | Previous – design and database planning | Planned the Home, Add Task, and Task Details screens, created a wireframe design, and documented the SQLite table and CRUD operations. Kotlin, Compose, and Room were the original implementation choices. |
-| 0.3 | Current – Project Activity 3 | Switched to Java, XML, and SQLiteOpenHelper; prepared the three activity classes, local database, task grouping, editing, completion, and deletion; added test files and updated documentation. Android build and emulator tests remain pending. |
-| 0.4 | Planned – testing and improvements | Build the app, test task creation and editing, verify saved data after reopening, test offline use, and correct any issues. |
-| 1.0 | Planned – final submission | Finalize and publish the tested source code and README by the end of Week 7; prepare the final program for Module 8. |
-
 ## Open the project in Android Studio
 
-1. Extract the ZIP file into a normal folder on your computer, or clone this repository.
-2. Double-click `setup-gradle.bat` on Windows (or run `sh setup-gradle.sh` on macOS/Linux). This downloads and checks the official Gradle wrapper JAR, which is not included in the source. An internet connection is needed for initial setup only.
-3. In Android Studio, select **Open** and choose the folder containing `settings.gradle`.
+1. Extract the ZIP file into a normal folder on your computer.
+2. In the extracted DailyTaskTrackerJava folder, double-click `setup-gradle.bat` on Windows (or run `sh setup-gradle.sh` on macOS/Linux). This downloads and checks the official Gradle wrapper JAR, which is not included in the ZIP. An internet connection is needed for initial setup only.
+3. In Android Studio, select **Open** and choose the `DailyTaskTrackerJava` folder containing `settings.gradle`.
 4. Allow Gradle sync. Install Android SDK Platform 35 if prompted. Under Settings > Build, Execution, Deployment > Build Tools > Gradle, use JDK 17 (or a compatible embedded JDK, such as JDK 21). AGP 8.7.3 uses Gradle 8.9.
 5. In Device Manager, create an emulator (API 26 or newer). Select the emulator and run the `app` configuration using the green Run button.
 6. To produce a debug APK, use Build > Generate App Bundles or APKs > Generate APKs (menu wording can vary), or run `gradlew.bat assembleDebug` in a Windows terminal opened in the project folder. The output is `app/build/outputs/apk/debug/app-debug.apk`.
 
-The project is configured to compile against API 35 and targets API 34 for this local coursework prototype. It is not configured for Play Store submission. The Java edition has its own application ID so it can coexist with the Kotlin edition. Existing Kotlin app data is not migrated.
+The project compiles against API 35 and targets API 34 for this local coursework prototype. It is not configured for Play Store submission. The Java edition has its own application ID so it can coexist with the Kotlin edition. Existing Kotlin app data is not migrated.
 
 ## What the app does
 
